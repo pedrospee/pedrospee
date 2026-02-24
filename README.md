@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Pedro 👋
 
-<!--
-**pedrospee/pedrospee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer based in Germany 🇩🇪  
+Currently building backend projects and REST APIs.
 
-Here are some ideas to get you started:
+## 🧩 Focus
+- Backend Development
+- APIs & Process Logic
+- Software Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech
+- JavaScript (Node.js)
+- Python (Basics)
+- HTML / CSS
+- Git
+
+## 🚀 Current Goal
+Growing into a Software Engineer through real projects and continuous learning.
