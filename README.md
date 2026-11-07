@@ -1,91 +1,139 @@
 # Hi, I'm Pedro 👋
 
-Backend & Automation Developer based in Germany 🇩🇪
+### Software Engineer & Independent Builder
 
-I build backend applications, REST APIs and automation systems focused on process optimization, validation flows and scalable logic.
+**Backend Engineering · Software Architecture · Product Development**
 
-Most of my current work revolves around backend architecture, API communication, workflow automation and data handling. I’m also deeply interested in system validation, information security concepts and process reliability.
+I build software systems and independent products, combining engineering discipline with a product-oriented mindset.
 
----
+My focus is on backend engineering, system design, application security and building reliable applications that solve real-world problems.
 
-## 🧠 Current Focus
+Beyond writing code, I enjoy understanding the decisions behind software: how systems are structured, how data is managed, how security is enforced and how products evolve from an idea into a working application.
 
-- Backend Development
-- REST APIs
-- Automation & Workflow Systems
-- Process Logic & Validation
-- Software Architecture Fundamentals
-- Information Security Concepts
-- Low-level Programming Fundamentals with C
+I also use AI-assisted development as part of my workflow, with human ownership of requirements, architectural decisions, code review and validation.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧠 Engineering Focus
+
+- Backend Engineering & API Design
+- Software Architecture & System Design
+- Database Modeling & Data Integrity
+- Application Security & Secure Development
+- Automated Testing & Quality Engineering
+- AI-Assisted Software Development
+- SaaS & Independent Product Development
+
+---
+
+## 🚀 Public Projects
+
+### Solvia — Personal Finance Management
+
+A personal finance application designed to help users organize accounts, transactions, currencies and financial obligations through a structured financial model.
+
+**Engineering highlights:**
+- Domain-oriented financial core.
+- Double-entry accounting model.
+- Strict TypeScript and automated testing.
+- REST API and SQLite persistence.
+- Layered architecture and documented business rules.
+- Backup, restore and data export workflows.
+
+**Status:** Early development. Financial core and backend implemented; frontend development is ongoing.
+
+[Explore the repository](https://github.com/pedrospee/solvia)
+
+---
+
+## 🏗️ Independent Building
+
+I also work on independent software products, exploring product architecture, backend systems, mobile development, application security and sustainable product development.
+
+My approach is to build incrementally, validate technical decisions and treat product development as an engineering discipline.
+
+Some of this work remains private during active development.
+
+---
+
+## 🛠️ Technology Stack
 
 ### Languages
 - TypeScript
 - JavaScript
 - Python
 - C
-- HTML / CSS
 
-### Backend
+### Backend & APIs
 - Node.js
-- Express
 - Fastify
+- Hono
+- Express
 - REST APIs
-- Middleware Architecture
-- Route Handling
-- Request Validation
-
-### Database & ORM
-- Prisma ORM
-- Knex
-- SQLite
-- PostgreSQL
-
-### Validation & Testing
 - Zod
+
+### Databases & Data
+- PostgreSQL
+- SQLite
+- Prisma
+- Drizzle ORM
+
+### Frontend & Mobile
+- React
+- React Native
+- Expo
+- Vite
+- HTML & CSS
+
+### Testing & Code Quality
 - Vitest
+- Jest
 - Supertest
+- ESLint
+- Prettier
+- Biome
 
-### Tools & Workflow
+### Infrastructure & Tools
 - Git & GitHub
-- Docker (learning)
-- API-first development
-- Environment management
-- Database migrations
+- GitHub Actions
+- Docker
+- npm Workspaces
+- Supabase
 
 ---
 
-## 🚀 What I'm Building
+## ⚙️ Engineering Principles
 
-I enjoy creating systems that automate repetitive processes, improve operational workflows and handle data validation reliably.
+I believe building software is about more than making features work.
 
-Recently, I’ve been focusing on:
-- scalable backend structures;
-- validation layers;
-- API architecture;
-- automation logic;
-- testing practices;
-- workflow reliability.
+My engineering approach emphasizes:
 
-I’m also studying lower-level programming concepts with C to strengthen my understanding of memory, performance and computer fundamentals.
-
----
-
-## 📚 Learning Journey
-
-Currently improving my knowledge in:
-- Software Engineering principles
-- Authentication & Security concepts
-- System Design fundamentals
-- Backend scalability
-- Performance optimization
-- Information Security foundations
+- **Architecture before implementation:** understand requirements, responsibilities and trade-offs before writing code.
+- **Security by design:** consider permissions, trust boundaries and attack surfaces from the beginning.
+- **Explicit decisions:** document architectural choices and their rationale.
+- **Quality through automation:** use testing, static analysis and CI to detect problems early.
+- **Incremental development:** prefer small, reviewable and verifiable changes.
+- **AI with engineering oversight:** use AI to accelerate implementation and learning while maintaining human responsibility for technical decisions and validation.
+- **Product thinking:** build solutions around real problems, not technology for its own sake.
 
 ---
 
-## 🎯 Goal
+## 📚 Currently Exploring
 
-Growing into a highly technical Backend & Automation Engineer by building real-world systems, improving architecture decisions and continuously deepening my engineering fundamentals
+- Advanced Backend Architecture
+- Application Security & Threat Modeling
+- Database Security and Row-Level Security (RLS)
+- System Design & Scalability
+- Mobile Application Development
+- Secure AI-powered Applications
+- SaaS Product Development
+
+---
+
+## 🌍 Connect
+
+- GitHub: [@pedrospee](https://github.com/pedrospee)
+
+---
+
+*Building reliable software. Learning through engineering. Creating products with purpose.*
