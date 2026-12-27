@@ -78,7 +78,6 @@ How I set up Claude Code in my projects:
 ### Backend & APIs
 - Node.js
 - Fastify
-- Hono
 - Express
 - REST APIs
 - Zod
@@ -89,10 +88,7 @@ How I set up Claude Code in my projects:
 - Prisma
 - Drizzle ORM
 
-### Frontend & Mobile
-- React
-- React Native
-- Expo
+### Frontend
 - Vite
 - HTML & CSS
 
@@ -101,8 +97,6 @@ How I set up Claude Code in my projects:
 - Jest
 - Supertest
 - ESLint
-- Prettier
-- Biome
 
 ### Infrastructure & Tools
 - Git & GitHub
@@ -114,8 +108,9 @@ How I set up Claude Code in my projects:
 ### ⚡ Vibecoded
 Technologies I have used mainly through AI-assisted projects and am still learning:
 
-- **Web & mobile:** TanStack Query, React Router, Expo Router, EAS Build
-- **Backend & AI agents:** FastAPI, LangGraph, Redis
+- **Web & mobile:** React, React Native, Expo, Expo Router, EAS Build, TanStack Query, React Router
+- **Backend & AI agents:** Hono, FastAPI, LangGraph, Redis
+- **Code quality:** Prettier, Biome
 - **Testing & security:** Maestro, Gitleaks, Cloudflare Turnstile, Row-Level Security (RLS)
 
 ---
