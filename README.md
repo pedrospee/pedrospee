@@ -1,26 +1,24 @@
 # Hi, I'm Pedro 👋
 
-### Software Engineer & Independent Builder
+### Software Engineering Student & Independent Builder
 
-**Backend Engineering · Software Architecture · Product Development**
+**Backend Development · Software Architecture · AI-Assisted Development**
 
-I build software systems and independent products, combining engineering discipline with a product-oriented mindset.
+I'm a student learning software engineering by building real products, from the first requirement to a working application.
 
-My focus is on backend engineering, system design, application security and building reliable applications that solve real-world problems.
+My focus is on backend development, system design and application security. I enjoy understanding the decisions behind software: how systems are structured, how data is managed, how security is enforced and how an idea becomes a product.
 
-Beyond writing code, I enjoy understanding the decisions behind software: how systems are structured, how data is managed, how security is enforced and how products evolve from an idea into a working application.
-
-I also use AI-assisted development as part of my workflow, with human ownership of requirements, architectural decisions, code review and validation.
+I vibecode in the open: Claude Code writes much of the implementation in my recent projects, while I define the requirements, make the architectural decisions, and review and validate the result. It is also how I learn.
 
 ---
 
-## 🧠 Engineering Focus
+## 🧠 Learning Focus
 
-- Backend Engineering & API Design
+- Backend Development & API Design
 - Software Architecture & System Design
 - Database Modeling & Data Integrity
 - Application Security & Secure Development
-- Automated Testing & Quality Engineering
+- Automated Testing
 - AI-Assisted Software Development
 - SaaS & Independent Product Development
 
@@ -30,7 +28,7 @@ I also use AI-assisted development as part of my workflow, with human ownership 
 
 ### Solvia — Personal Finance Management
 
-A personal finance application designed to help users organize accounts, transactions, currencies and financial obligations through a structured financial model.
+A personal finance application designed to help users organize accounts, transactions, currencies and financial obligations through a structured financial model. It is also my experiment in how far vibecoding can go with human-defined rules and architecture.
 
 **Engineering highlights:**
 - Domain-oriented financial core.
@@ -50,9 +48,22 @@ A personal finance application designed to help users organize accounts, transac
 
 I also work on independent software products, exploring product architecture, backend systems, mobile development, application security and sustainable product development.
 
-My approach is to build incrementally, validate technical decisions and treat product development as an engineering discipline.
+My approach is to build incrementally, validate technical decisions and treat every project as a way to learn.
 
 Some of this work remains private during active development.
+
+---
+
+## 🤖 Building with Claude
+
+How I set up Claude Code in my projects:
+
+- **Project instructions (`CLAUDE.md`):** engineering standards, scope rules and risk levels for each task.
+- **Custom skill:** orchestrates a task from planning to delivery.
+- **Subagents:** separate architect, developer, QA and reviewer roles.
+- **Hooks:** guards that check shell commands and file edits.
+- **Permissions & sandbox:** limits on what the agent can read, change and run.
+- **Human approval:** I approve sensitive changes and every deploy.
 
 ---
 
@@ -100,20 +111,27 @@ Some of this work remains private during active development.
 - npm Workspaces
 - Supabase
 
+### ⚡ Vibecoded
+Technologies I have used mainly through AI-assisted projects and am still learning:
+
+- **Web & mobile:** TanStack Query, React Router, Expo Router, EAS Build
+- **Backend & AI agents:** FastAPI, LangGraph, Redis
+- **Testing & security:** Maestro, Gitleaks, Cloudflare Turnstile, Row-Level Security (RLS)
+
 ---
 
 ## ⚙️ Engineering Principles
 
 I believe building software is about more than making features work.
 
-My engineering approach emphasizes:
+The principles I try to apply:
 
 - **Architecture before implementation:** understand requirements, responsibilities and trade-offs before writing code.
 - **Security by design:** consider permissions, trust boundaries and attack surfaces from the beginning.
 - **Explicit decisions:** document architectural choices and their rationale.
 - **Quality through automation:** use testing, static analysis and CI to detect problems early.
 - **Incremental development:** prefer small, reviewable and verifiable changes.
-- **AI with engineering oversight:** use AI to accelerate implementation and learning while maintaining human responsibility for technical decisions and validation.
+- **AI with human oversight:** use AI to accelerate implementation and learning while keeping responsibility for technical decisions and validation.
 - **Product thinking:** build solutions around real problems, not technology for its own sake.
 
 ---
@@ -122,9 +140,10 @@ My engineering approach emphasizes:
 
 - Advanced Backend Architecture
 - Application Security & Threat Modeling
-- Database Security and Row-Level Security (RLS)
+- Database Security
 - System Design & Scalability
 - Mobile Application Development
+- Agentic Development Workflows
 - Secure AI-powered Applications
 - SaaS Product Development
 
